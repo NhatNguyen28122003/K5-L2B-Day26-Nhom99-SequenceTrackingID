@@ -1,1 +1,20 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,"Xe do 1 ben trai gan nhat, huong cung chieu xe ghi hinh",0,13,1
+2,Car,"Xe do 2 ben trai o giua, huong nguoc chieu",0,19,1
+3,Car,"Xe do 3 ben trai phia xa, huong nguoc chieu (khuat tam F7 va F17-F20)",0,24,1
+4,Van,Xe thung kin chay nguoc chieu lan trai,0,22,1
+5,Cyclist,Nguoi dap xe nguoc chieu lan trai,0,13,1
+6,Pedestrian,Nguoi di bo 1 nhom 5 nguoi via he phai gan (sat long duong),0,12,1
+7,Pedestrian,Nguoi di bo 2 nhom 5 nguoi via he phai gan,0,10,1
+8,Pedestrian,Nguoi di bo 3 nhom 5 nguoi via he phai gan,0,8,1
+9,Pedestrian,Nguoi di bo 4 nhom 5 nguoi via he phai gan,0,7,1
+10,Pedestrian,Nguoi di bo 5 nhom 5 nguoi via he phai gan (ngoai cung),0,4,1
+11,Pedestrian,Nguoi di bo di le via he phai,0,15,1
+12,Pedestrian,Nguoi di bo 1 cap via he trai sau xe do (phia trong),0,18,1
+13,Pedestrian,Nguoi di bo 2 cap via he trai sau xe do (gan duong hon),0,18,1
+14,Pedestrian,Nguoi di bo 1 nhom 3 nguoi nguoc chieu via he phai (sat duong),0,24,1
+15,Pedestrian,Nguoi di bo 2 nhom 3 nguoi nguoc chieu via he phai (o giua),0,24,1
+16,Pedestrian,Nguoi di bo 3 nhom 3 nguoi nguoc chieu via he phai (ngoai cung),0,24,1
+17,Pedestrian,"Nguoi di bo 1 cap xa via he phai nguoc chieu (sat duong hon, khuat tam F19)",14,24,4
+18,Pedestrian,"Nguoi di bo 2 cap xa via he phai nguoc chieu (ngoai hon, khuat tam F22)",14,23,4
+19,Car,Xe do 4 ben trai phia xa lo ro tu frame 18,18,24,5
