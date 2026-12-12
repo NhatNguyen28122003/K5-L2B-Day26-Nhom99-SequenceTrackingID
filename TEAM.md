@@ -12,11 +12,11 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-| 1 | Nguyễn Văn Nhất | 2A202603273 | NhatNguyen28122003 (GitHub) | 0–3 | Trưởng nhóm, viết báo cáo |
-| 2 | Nguyễn Ngọc Đồng | 2A202603291 | Cập nhật trên LMS (ẩn trên repo public) | 3–7 | Giữ guideline |
-| 3 | Trần Đức Kỳ | 2A202603277 | Cập nhật trên LMS (ẩn trên repo public) | 7–11 | Giữ sổ ID |
-| 4 | Nguyễn Quốc Hưng | 2A202603324 | Cập nhật trên LMS (ẩn trên repo public) | 11–16 | QC |
-| 5 | Đặng Thu Thúy | 2A202603263 | Cập nhật trên LMS (ẩn trên repo public) | 16–24 | Kiểm hướng & kích thước |
+| 1 | Nguyễn Văn Nhất | 2A202603273 | nhata4dx@gmail.com | 0–3 | Trưởng nhóm, viết báo cáo |
+| 2 | Nguyễn Ngọc Đồng | 2A202603291 | csjbvhfff@gmail.com | 3–7 | Giữ guideline |
+| 3 | Trần Đức Kỳ | 2A202603277 | tranducky03@gmail.com | 7–11 | Giữ sổ ID |
+| 4 | Nguyễn Quốc Hưng | 2A202603324 | sora.12082004@gmail.com | 11–16 | QC |
+| 5 | Đặng Thu Thúy | 2A202603263 | thuythu0965@gmail.com | 16–24 | Kiểm hướng & kích thước |
 
 ## Cá nhân
 

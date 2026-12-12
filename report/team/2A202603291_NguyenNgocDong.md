@@ -18,7 +18,7 @@
 ## 3. Đóng góp cụ thể
 
 - **Hiệu chỉnh (frame 0 và 12):** Tham gia gán độc lập frame 0 và 12, tổng hợp và chốt 10 quy ước bổ sung trong `QUYET_DINH.md` (lọc vật phía sau camera `x < 0`, giữ `Cyclist` từ F0, giữ `Van` xuyên suốt, chuẩn hướng `~180°` và chuẩn kích thước).
-- **Phase 1 (cuboid):** Tự gán 80 cuboid trên 5 frame `3–7` (lưu bản gốc tại `nop_bai/p1/goc/2.json`). Sau kiểm chéo với STT 1, loại bỏ `Car` `(40.1, 5.9)` bị che nặng sát ngưỡng 40 m để đồng bộ với khúc 1 và khúc 3, đồng thời bổ sung 1 `Pedestrian` lẻ ở F4 vào `nop_bai/p1/2.json`.
+- **Phase 1 (cuboid):** Bản gốc `nop_bai/p1/goc/2.json` gồm 80 cuboid trên 5 frame `3–7`; tệp này được tạo với sự hỗ trợ của công cụ AI rồi xuất thành tệp tham khảo, không phải 80 cuboid tự vẽ tay hoàn toàn trên CVAT. Sau kiểm chéo với STT 1, loại bỏ `Car` `(40.1, 5.9)` bị che nặng sát ngưỡng 40 m để đồng bộ với khúc 1 và khúc 3, đồng thời bổ sung 1 `Pedestrian` lẻ ở F4 vào `nop_bai/p1/2.json`.
 - **Kiểm chéo & sửa lỗi:** Kiểm chéo khúc STT 3 (`7–11`), phát hiện 20 khối `Pedestrian` phía sau camera (`x < 0`), lỗi đổi nhãn `Van → Car`, thiếu `Car` `(31.8, 6.4)` và `Pedestrian` `(21.4→22.5, -9.1)`, giúp giảm mạnh sai lệch ở frame gối 7.
 - **Phase 2 (tracking & `gid`):** Nhận bàn giao `gid` `1–16` từ STT 1 tại frame gối 3, gộp 16 Track trong khúc `3–7`, đánh dấu `Outside` tại F5 cho `gid = 10` và `Occluded` tại F7 cho `gid = 3`, bàn giao tiếp `gid` tại frame gối 7 cho STT 3.
 

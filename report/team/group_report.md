@@ -19,7 +19,7 @@ Số dòng báo lỗi trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần 
 
 | Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
 |---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | 50 | 0 | Lệch kích thước quá 15% (29 dòng), thiếu/thừa vật ở frame gối (19 dòng, gồm vật phía sau camera `x < 0` ở STT 3 và 3 vật sót ở STT 1), khác lớp `Van`/`Car` (2 dòng) |
+| Phase 1 (`khac_biet_p1.csv`) | 50 | 0 | Lệch kích thước quá 15% (27 dòng), thiếu/thừa vật ở frame gối (21 dòng, gồm vật phía sau camera `x < 0` ở STT 3 và 3 vật sót ở STT 1), khác lớp `Van`/`Car` (2 dòng) |
 | Phase 2 (`khac_biet_p2.csv`) | 0 | 0 | Nhờ xử lý triệt để Phase 1 trước khi dựng Track, áp dụng đồng bộ sổ `SO_ID.csv` (`gid` 1–19), gắn `gid` cho vật 1-frame (`gid=9` tại F7) và đặt đúng `Occluded`/`Outside` nên khi chạy `ghep.py --track` đạt 0 lỗi chỗ nối và 19 Track liền mạch |
 
 ## 4. Ba ca khó nhất
