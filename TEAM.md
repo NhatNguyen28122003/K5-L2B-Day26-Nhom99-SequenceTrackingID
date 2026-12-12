@@ -2,9 +2,9 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm:Nhom99
+- Lớp / Level:L2B
+- Repo nhóm:https://github.com/NhatNguyen28122003/K5-L2B-Day25-Nhom99-BatchAuditStudent
 
 ## Thành viên
 
